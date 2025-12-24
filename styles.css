@@ -1,0 +1,106 @@
+html {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    font-family: "TASA Orbiter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    border: solid black 10px;
+}
+
+.calculator-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    height: 610px;
+    /* border: solid black 1px; */
+    padding: 5px;
+    border-radius: 20px;
+    background-color: black;
+}
+
+.display {
+    width: 370px;
+    flex: 1;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    /* border: solid black 1px; */
+    border-radius: 20px;
+    background-color: white;
+}
+
+.keys-container {
+    display: flex;
+    width: 370px;
+    flex: 5;
+    margin-bottom: 20px;
+}
+
+.non-operator-keys {
+    display: flex;
+    flex-direction: column;
+    flex: 3;
+    font-size: 35px;
+    /* border: solid red 1px; */
+}
+
+.operator-keys {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    font-size: 50px;
+    /* border: solid red 1px; */
+}
+
+.special-keys {
+    display: flex;
+    flex: 1;
+    /* border: solid red 1px; */
+}
+
+.operator-keys .key {
+    background-color: #FF9200;
+}
+
+.special-keys .key {
+    background-color: #5C5C5E;
+}
+
+.key {
+    display: flex;
+    flex: 1;
+    aspect-ratio: 1 / 1;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    min-height: 0;
+    background-color: #2A2A2C;
+    color: white;
+    margin: 8px 4px 0 4px;
+    border-radius: 50%;
+}
+
+.num-keys {
+    display: flex;
+    flex-direction: column;
+    flex: 4;
+    /* border: solid red 1px; */
+}
+
+.num-row {
+    display: flex;
+    /* border: solid red 1px; */
+}
+
+#zero-key {
+    aspect-ratio: 2 / 1;
+    flex: 2;
+    border-radius: 50px;
+}
